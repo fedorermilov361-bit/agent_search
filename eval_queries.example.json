@@ -1,0 +1,5 @@
+[
+  {"query": "курс биткоина к доллару", "expect": ["coindesk.com", "coinmarketcap.com"]},
+  {"query": "python asyncio gather semaphore", "expect": ["docs.python.org"]},
+  {"query": "carbonara recipe pecorino", "expect": ["/carbonara"]}
+]

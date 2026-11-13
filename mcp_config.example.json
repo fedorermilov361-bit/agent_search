@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "agent-search": {
+      "command": "python",
+      "args": ["/ПОЛНЫЙ/ПУТЬ/agent_search.py", "--mcp"],
+      "env": {
+        "READER_LLM_PRESET": "ollama",
+        "LLM_BASE_URL": "http://localhost:11434/v1",
+        "LLM_MODEL": "qwen2.5:14b"
+      }
+    }
+  }
+}

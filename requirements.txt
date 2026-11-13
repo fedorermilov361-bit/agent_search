@@ -1,0 +1,11 @@
+beautifulsoup4
+lxml
+numpy
+httpx
+fastembed
+# по желанию: curl_cffi (лучше обходит блокировки), fastapi + uvicorn (для --serve), jsonschema, playwright (для прямого Google)
+
+# необязательно (без них работает прежний разбор):
+# pypdf>=4        # PDF-страницы
+# trafilatura>=1.8  # лучшее выделение основного текста
+# playwright>=1.45  # страницы на JavaScript (SEARCH_RENDER=1; затем: playwright install chromium)
