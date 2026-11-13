@@ -71,3 +71,9 @@ LLM: по умолчанию Cloudflare Workers AI (модель — `@cf/openai
 `effort="ultra"` — до 8 раундов, больше запросов и страниц за раунд; `time_budget_s` (60–10800 с; для ultra по умолчанию 1200). Фоновую задачу можно **мягко остановить**: `job_status(job_id, stop=true)` / `POST /jobs/{id}/stop` / `client.stop(id)` — итог строится из уже собранного, `partial: true`. `cancel` остаётся жёсткой отменой без результата.
 
 CLI: `--language ru`, `--location DE`, `--context 4000`, `--additional "запрос"`, `--type deep`.
+
+## Лицензия
+
+Проект распространяется по лицензии [Apache License 2.0](LICENSE).
+
+Copyright 2026 ermilov fedor
