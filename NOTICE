@@ -1,0 +1,7 @@
+agent_search
+Copyright 2026 ermilov fedor
+
+Licensed under the Apache License, Version 2.0 (see the LICENSE file).
+
+Third-party dependencies are installed separately and are distributed under
+their own licenses; see requirements.txt for the list they are taken from.
